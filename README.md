@@ -4,8 +4,8 @@
 
 ### `LORDONYXX` · Institutional Quant Trade Factory · Bangkok
 
-<a href="https://gentle-tanuki-02ed4d.netlify.app/">
-  <img src="https://img.shields.io/badge/LIVE_TERMINAL-gentle--tanuki--02ed4d.netlify.app-e10600?style=for-the-badge&logo=netlify&logoColor=white" alt="Live Terminal"/>
+<a href="https://vampire-trade-rich.pages.dev/">
+  <img src="https://img.shields.io/badge/LIVE_TERMINAL-vampire--trade--rich.pages.dev-e10600?style=for-the-badge&logo=cloudflarepages&logoColor=white" alt="Live Terminal"/>
 </a>
 <a href="https://github.com/LORDONYXX/lyxnyx-quant-lab/actions/workflows/ci.yml">
   <img src="https://github.com/LORDONYXX/lyxnyx-quant-lab/actions/workflows/ci.yml/badge.svg" alt="Quant CI"/>
@@ -61,7 +61,7 @@ flowchart LR
     E -->|"★ MR->Trend Promotion"| D
     D --> F["Execution Stack (100% Parity)\nTradingView Pine v7 · MT4 .ex4 · MT5 .ex5"]
     B --> G["RTX 2060 CUDA ML Lab\nCausal HMM + LightGBM/CatBoost/PyTorch\nPurged CV · MLflow · 1,000-Run MC"]
-    F --> H["Live Web Terminal (10 Pages)\ngentle-tanuki-02ed4d.netlify.app"]
+    F --> H["Live Web Terminal (10 Pages)\nvampire-trade-rich.pages.dev"]
 ```
 
 ---
@@ -70,14 +70,14 @@ flowchart LR
 
 | Page | Function | Live Link |
 | :--- | :--- | :---: |
-| **Main Terminal** | Live Markets, Watchlist, Risk Calc, v7 Hybrid Scoreboard & Downloads | [Open ↗](https://gentle-tanuki-02ed4d.netlify.app/index.html) |
-| **Strategy + OI** | KP Backtest-Lite, Walk-Forward, Binance OI/Funding, CNN & Crypto F&G | [Open ↗](https://gentle-tanuki-02ed4d.netlify.app/strategy.html) |
-| **KP v6 Gray-Candle** | Live Gray-Candle Quant Chart with MESA & Regime Overlays | [Open ↗](https://gentle-tanuki-02ed4d.netlify.app/terminal-v6.html) |
-| **Quant Math 50** | Interactive 50-Formula Quant Workbench (Kelly, Hurst, GARCH, OU, Sharpe) | [Open ↗](https://gentle-tanuki-02ed4d.netlify.app/quant-math.html) |
-| **Contrarian 3-Layer** | 3-Layer Contrarian Sentiment & Confluence Dashboard | [Open ↗](https://gentle-tanuki-02ed4d.netlify.app/contrarian.html) |
-| **Gold Flow + OI** | XAUUSD Session Flow, Macro Drivers & Open Interest Profile | [Open ↗](https://gentle-tanuki-02ed4d.netlify.app/gold-flow.html) |
-| **Trade Journal** | 5-Gate Pre-Trade Checklist, R-Multiple Log & Risk Console | [Open ↗](https://gentle-tanuki-02ed4d.netlify.app/journal.html) |
-| **Architecture** | Full Factory System Topology & Risk Guardrails | [Open ↗](https://gentle-tanuki-02ed4d.netlify.app/architecture.html) |
+| **Main Terminal** | Live Markets, Watchlist, Risk Calc, v7 Hybrid Scoreboard & Downloads | [Open ↗](https://vampire-trade-rich.pages.dev/) |
+| **Strategy + OI** | KP Backtest-Lite, Walk-Forward, Binance OI/Funding, CNN & Crypto F&G | [Open ↗](https://vampire-trade-rich.pages.dev/strategy) |
+| **KP v6 Gray-Candle** | Live Gray-Candle Quant Chart with MESA & Regime Overlays | [Open ↗](https://vampire-trade-rich.pages.dev/terminal-v6) |
+| **Quant Math 50** | Interactive 50-Formula Quant Workbench (Kelly, Hurst, GARCH, OU, Sharpe) | [Open ↗](https://vampire-trade-rich.pages.dev/quant-math) |
+| **Contrarian 3-Layer** | 3-Layer Contrarian Sentiment & Confluence Dashboard | [Open ↗](https://vampire-trade-rich.pages.dev/contrarian) |
+| **Gold Flow + OI** | XAUUSD Session Flow, Macro Drivers & Open Interest Profile | [Open ↗](https://vampire-trade-rich.pages.dev/gold-flow) |
+| **Trade Journal** | 5-Gate Pre-Trade Checklist, R-Multiple Log & Risk Console | [Open ↗](https://vampire-trade-rich.pages.dev/journal) |
+| **Architecture** | Full Factory System Topology & Risk Guardrails | [Open ↗](https://vampire-trade-rich.pages.dev/architecture) |
 
 ---
 
@@ -107,7 +107,7 @@ flowchart LR
 
 <div align="center">
 
-**[⚡ Launch VAMPIRE LYXNYX Quant Terminal](https://gentle-tanuki-02ed4d.netlify.app/)** · **[📊 Strategy + OI Console](https://gentle-tanuki-02ed4d.netlify.app/strategy.html)** · **[∑ Quant Math 50](https://gentle-tanuki-02ed4d.netlify.app/quant-math.html)**
+**[⚡ Launch VAMPIRE LYXNYX Quant Terminal](https://vampire-trade-rich.pages.dev/)** · **[📊 Strategy + OI Console](https://vampire-trade-rich.pages.dev/strategy)** · **[∑ Quant Math 50](https://vampire-trade-rich.pages.dev/quant-math)**
 
 *Research & Quant Engineering Lab of LORDONYXX · Indicative market data only · Not financial advice*
 
