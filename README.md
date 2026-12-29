@@ -2,7 +2,7 @@
 
 # ⬛ THE BLACK NOTEBOOK v7 — VAMPIRE LYXNYX — BLACKOUT
 
-### `LORDONYXX` · Institutional Quant Trade Factory · Bangkok
+### `LORDONYXX` · Quant Trader · Algo Developer · Bangkok
 
 <a href="https://vampire-trade-rich.pages.dev/">
   <img src="https://img.shields.io/badge/LIVE_TERMINAL-vampire--trade--rich.pages.dev-e10600?style=for-the-badge&logo=cloudflarepages&logoColor=white" alt="Live Terminal"/>
@@ -11,7 +11,11 @@
   <img src="https://github.com/LORDONYXX/lyxnyx-quant-lab/actions/workflows/ci.yml/badge.svg" alt="Quant CI"/>
 </a>
 <img src="https://img.shields.io/badge/ENGINE-v7_HYBRID_(MR_+_TREND)-00e676?style=for-the-badge&logo=tradingview&logoColor=black" alt="v7 Hybrid"/>
-<img src="https://img.shields.io/badge/PLATFORMS-PINE_v5_%7C_MT4_%7C_MT5_%7C_PYTHON-00e5ff?style=for-the-badge" alt="Platforms"/>
+<img src="https://img.shields.io/badge/PINE_SCRIPT-v5-00e5ff?style=for-the-badge&logo=tradingview&logoColor=black" alt="Pine Script v5"/>
+<img src="https://img.shields.io/badge/PYTHON-3.12-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
+<img src="https://img.shields.io/badge/METATRADER-4_%7C_5-dc7a0a?style=for-the-badge" alt="MetaTrader 4/5"/>
+<img src="https://img.shields.io/badge/CLOUDFLARE-PAGES-f6821f?style=for-the-badge&logo=cloudflarepages&logoColor=white" alt="Cloudflare Pages"/>
+<img src="https://img.shields.io/badge/TRADINGVIEW-charting-2962ff?style=for-the-badge&logo=tradingview&logoColor=white" alt="TradingView"/>
 <img src="https://img.shields.io/badge/GPU_ML-RTX_2060_CUDA_%7C_NUMBA_JIT-76b900?style=for-the-badge&logo=nvidia&logoColor=white" alt="CUDA"/>
 <img src="https://img.shields.io/badge/AUDIT-ZERO_LOOKAHEAD_PASSED-ffd600?style=for-the-badge" alt="Zero Lookahead"/>
 
@@ -61,23 +65,36 @@ flowchart LR
     E -->|"★ MR->Trend Promotion"| D
     D --> F["Execution Stack (100% Parity)\nTradingView Pine v7 · MT4 .ex4 · MT5 .ex5"]
     B --> G["RTX 2060 CUDA ML Lab\nCausal HMM + LightGBM/CatBoost/PyTorch\nPurged CV · MLflow · 1,000-Run MC"]
-    F --> H["Live Web Terminal (10 Pages)\nvampire-trade-rich.pages.dev"]
+    F --> H["Live Web Terminal (13 Pages)\nvampire-trade-rich.pages.dev"]
 ```
 
 ---
 
-## 🌐 Live Quant Terminal — 10-Page Suite
+## 🌐 Live Quant Terminal — 13-Page Suite
 
 | Page | Function | Live Link |
 | :--- | :--- | :---: |
 | **Main Terminal** | Live Markets, Watchlist, Risk Calc, v7 Hybrid Scoreboard & Downloads | [Open ↗](https://vampire-trade-rich.pages.dev/) |
-| **Strategy + OI** | KP Backtest-Lite, Walk-Forward, Binance OI/Funding, CNN & Crypto F&G | [Open ↗](https://vampire-trade-rich.pages.dev/strategy) |
-| **KP v6 Gray-Candle** | Live Gray-Candle Quant Chart with MESA & Regime Overlays | [Open ↗](https://vampire-trade-rich.pages.dev/terminal-v6) |
+| **Strategy + OI** | LYXNYX Backtest-Lite, Walk-Forward, Binance OI/Funding, CNN & Crypto F&G | [Open ↗](https://vampire-trade-rich.pages.dev/strategy) |
+| **LYXNYX v6 Gray-Candle** | Live Gray-Candle Quant Chart with MESA & Regime Overlays | [Open ↗](https://vampire-trade-rich.pages.dev/terminal-v6) |
 | **Quant Math 50** | Interactive 50-Formula Quant Workbench (Kelly, Hurst, GARCH, OU, Sharpe) | [Open ↗](https://vampire-trade-rich.pages.dev/quant-math) |
 | **Contrarian 3-Layer** | 3-Layer Contrarian Sentiment & Confluence Dashboard | [Open ↗](https://vampire-trade-rich.pages.dev/contrarian) |
 | **Gold Flow + OI** | XAUUSD Session Flow, Macro Drivers & Open Interest Profile | [Open ↗](https://vampire-trade-rich.pages.dev/gold-flow) |
 | **Trade Journal** | 5-Gate Pre-Trade Checklist, R-Multiple Log & Risk Console | [Open ↗](https://vampire-trade-rich.pages.dev/journal) |
+| **Obsidian Quant Deck** | Monochrome Quant Deck · SD Range · Strike OI · Positioning · Sentiment · L2 DOM | [Open ↗](https://vampire-trade-rich.pages.dev/quant-deck) |
+| **Regime & Vol Lab** | 3-State HMM · Volatility Cone · Shift(1) Backtest · Alpha Lab | [Open ↗](https://vampire-trade-rich.pages.dev/quant-lab) |
+| **Quant Hub + AI** | Vampire Quant Hub — 8 Lords, Anime Skins, AI Quant Copilot | [Open ↗](https://vampire-trade-rich.pages.dev/hub) |
+| **Classic Terminal** | 14-Part Legacy + Current Terminal, Greeks, Monte Carlo, CVD/L2 | [Open ↗](https://vampire-trade-rich.pages.dev/classic) |
+| **Options Lab** | Options analysis lab | [Open ↗](https://vampire-trade-rich.pages.dev/options-lab) |
 | **Architecture** | Full Factory System Topology & Risk Guardrails | [Open ↗](https://vampire-trade-rich.pages.dev/architecture) |
+
+---
+
+## 🔗 Connect
+
+- 🌐 **Live Quant Terminal:** [vampire-trade-rich.pages.dev](https://vampire-trade-rich.pages.dev/)
+- 🐙 **GitHub:** [github.com/LORDONYXX](https://github.com/LORDONYXX)
+- 💬 **Discord / Telegram:** public invite links available from the owner
 
 ---
 
@@ -88,7 +105,7 @@ flowchart LR
 | [`LORDONYXX/lyxnyx-quant-lab`](https://github.com/LORDONYXX/lyxnyx-quant-lab) | Numba-JIT Backtester, Purged Walk-Forward CV, Deflated Sharpe, Monte Carlo |
 | [`LORDONYXX/lyxnyx-quant-brain`](https://github.com/LORDONYXX/lyxnyx-quant-brain) | Agent-Readable Quant Knowledge Brain (9-book chapter summaries with page cites) |
 | [`LORDONYXX/lyxnyx-journal`](https://github.com/LORDONYXX/lyxnyx-journal) | Trade Journal Kit (CSV schema, pre-trade/weekly review templates, R-stats) |
-| `vampire-trade-rich` *(Private Core)* | Full Web Terminal, KP v7 Hybrid Pine Script + Compiled MT4/MT5 EAs + GPU ML |
+| `vampire-trade-rich` *(Private Core)* | Full Web Terminal, LYXNYX v7 Hybrid Pine Script + Compiled MT4/MT5 EAs + GPU ML |
 
 ---
 
