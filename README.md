@@ -98,7 +98,8 @@ flowchart LR
 
 - 🌐 **Live Quant Terminal:** [vampire-trade-rich.pages.dev](https://vampire-trade-rich.pages.dev/)
 - 🐙 **GitHub:** [github.com/LORDONYXX](https://github.com/LORDONYXX)
-- 💬 **Discord / Telegram:** public invite links available from the owner
+- 💬 **Discord:** [discord.gg/YHpYHwbQb](https://discord.gg/YHpYHwbQb)
+- ✈️ **Telegram:** [t.me/coldworldz](https://t.me/coldworldz)
 
 ---
 
