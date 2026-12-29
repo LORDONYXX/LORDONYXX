@@ -2,7 +2,11 @@
 
 # ⬛ THE BLACK NOTEBOOK v7 — VAMPIRE LYXNYX — BLACKOUT
 
-### `LORDONYXX` · Quant Trader · Algo Developer · Bangkok
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=900&color=E10600&center=true&vCenter=true&width=700&lines=Systematic+Trader+%7C+Algorithmic+Developer+%7C+Quant+Research;I+build+XAUUSD+%2F+BTC+%2F+US+strategies+%E2%80%94+Pine+v5+%2B+MT4%2F5+EA;Backtesting+%2B+Risk+%2B+Execution+%E2%80%94+measured+in+R" alt="typing intro"/>
+
+### `LORDONYXX` · Systematic Trader · Algorithmic Developer · Quant Research · Bangkok
+
+**What I build** — systematic XAUUSD / BTC / US equity strategies · Pine Script v5 · MetaTrader 4/5 EAs · causal no-lookahead backtests, measured in R not promises.
 
 <a href="https://vampire-trade-rich.pages.dev/">
   <img src="https://img.shields.io/badge/LIVE_TERMINAL-vampire--trade--rich.pages.dev-e10600?style=for-the-badge&logo=cloudflarepages&logoColor=white" alt="Live Terminal"/>
@@ -112,6 +116,8 @@ flowchart LR
 ## 📈 GitHub Telemetry
 
 <div align="center">
+  <img src="https://streak-stats.demolab.com/?user=LORDONYXX&theme=tokyonight&background=0a0a0d&ring=e10600&fire=e10600&currStreakLabel=00e5ff&sideNums=e0e0e0&sideLabels=e0e0e0&currStreakNum=e0e0e0&border=26262e" alt="GitHub Streak"/>
+  <br/>
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=LORDONYXX&show_icons=true&theme=tokyonight&bg_color=0a0a0d&title_color=e10600&icon_color=00e5ff&text_color=e0e0e0&border_color=26262e&hide_border=false" alt="LORDONYXX Stats"/>
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=LORDONYXX&layout=compact&theme=tokyonight&bg_color=0a0a0d&title_color=e10600&text_color=e0e0e0&border_color=26262e&hide_border=false" alt="Top Languages"/>
 </div>
